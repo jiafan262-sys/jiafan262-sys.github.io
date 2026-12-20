@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>创作笔记｜分镜提示词 · 资产规范 · 竖屏叙事｜JasperFanAI</title>
+<meta name="description" content="JasperFanAI 的创作笔记：H3 分镜提示词写法、角色资产素衣底模规范、9:16 竖屏 180 秒短剧的三次留人点。">
+<meta name="author" content="JasperFanAI">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://jasperfanai.com/notes/">
+<meta name="theme-color" content="#060A12">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="JasperFanAI · 贾府剧场">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="创作笔记｜分镜提示词 · 资产规范 · 竖屏叙事｜JasperFanAI">
+<meta property="og:description" content="JasperFanAI 的创作笔记：H3 分镜提示词写法、角色资产素衣底模规范、9:16 竖屏 180 秒短剧的三次留人点。">
+<meta property="og:url" content="https://jasperfanai.com/notes/">
+<meta property="og:image" content="https://jasperfanai.com/assets/img/og-share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="JasperFanAI · 把提示词，拍成一部剧">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="创作笔记｜分镜提示词 · 资产规范 · 竖屏叙事｜JasperFanAI">
+<meta name="twitter:description" content="JasperFanAI 的创作笔记：H3 分镜提示词写法、角色资产素衣底模规范、9:16 竖屏 180 秒短剧的三次留人点。">
+<meta name="twitter:image" content="https://jasperfanai.com/assets/img/og-share.jpg">
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<link rel="preconnect" href="https://miaoda.feishu.cn">
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Sans+SC:wght@400;500;700;900&amp;family=Space+Grotesk:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="../assets/css/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Blog","name":"创作笔记 · JasperFanAI","url":"https://jasperfanai.com/notes/","description":"关于分镜提示词、角色资产规范与竖屏短剧叙事的工作笔记。","inLanguage":"zh-CN","author":{"@id":"https://jasperfanai.com/#person"},"blogPost":[{"@type":"BlogPosting","headline":"H3 分镜提示词：把「一场戏」写进一段文字","url":"https://jasperfanai.com/notes/h3-prompts/","datePublished":"2026-12-12","author":{"@type":"Person","name":"JasperFanAI","url":"https://jasperfanai.com/about/"},"keywords":"H3 分镜提示词,AI 短剧提示词,分镜脚本,景别,运镜,镜头语言"},{"@type":"BlogPosting","headline":"角色资产为什么先做「素衣底模」","url":"https://jasperfanai.com/notes/suyi-model/","datePublished":"2026-11-28","author":{"@type":"Person","name":"JasperFanAI","url":"https://jasperfanai.com/about/"},"keywords":"素衣底模,角色资产,角色一致性,LoRA,三视图,AI 短剧制作"},{"@type":"BlogPosting","headline":"9:16 竖屏 180 秒：每一集都要有三次「留人点」","url":"https://jasperfanai.com/notes/vertical-180s/","datePublished":"2026-11-09","author":{"@type":"Person","name":"JasperFanAI","url":"https://jasperfanai.com/about/"},"keywords":"竖屏短剧,9:16,180 秒短剧,竖屏分镜,短剧节奏,钩子设计"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html" aria-label="JasperFanAI 首页">
+      <span class="brand-mark" aria-hidden="true">JF</span>
+      <span class="brand-name">JasperFan<em>AI</em></span>
+    </a>
+    <button class="nav-toggle" id="nav-toggle" type="button" aria-label="打开导航菜单" aria-expanded="false" aria-controls="site-nav">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a class="nav-link" href="../index.html">首页</a></li>
+        <li><a class="nav-link" href="../works/index.html">作品集</a></li>
+        <li><a class="nav-link" href="../studio/index.html">贾府剧场</a></li>
+        <li><a class="nav-link" href="../about/index.html">关于我</a></li>
+        <li><a class="nav-link active" aria-current="page" href="../notes/index.html">创作笔记</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+<div class="wrap">
+      <header class="page-head">
+        <span class="sec-bar" aria-hidden="true"></span>
+        <h1>创作笔记<span class="grad-text">.</span></h1>
+        <p>关于提示词、资产规范和竖屏叙事的工作笔记。写给未来的自己，也写给同行的人。</p>
+      </header>
+
+      <div class="note-list">
+<a class="note-card" href="h3-prompts/index.html">
+  <span class="note-idx" aria-hidden="true">01</span>
+  <div>
+    <div class="note-meta"><span class="tag">分镜提示词</span><span>2026-12-12</span><span>约 6 分钟</span></div>
+    <h3>H3 分镜提示词：把「一场戏」写进一段文字</h3>
+    <p>从景别、运镜、光影到台词节奏，一套可复用的写法，让生成结果更接近分镜意图。</p>
+    <span class="note-more">阅读全文</span>
+  </div>
+</a>
+<a class="note-card" href="suyi-model/index.html">
+  <span class="note-idx" aria-hidden="true">02</span>
+  <div>
+    <div class="note-meta"><span class="tag">资产规范</span><span>2026-11-28</span><span>约 5 分钟</span></div>
+    <h3>角色资产为什么先做「素衣底模」</h3>
+    <p>服装归道具、人物用素衣底模——把角色拆开管理，是保证多集一致性最省力的办法。</p>
+    <span class="note-more">阅读全文</span>
+  </div>
+</a>
+<a class="note-card" href="vertical-180s/index.html">
+  <span class="note-idx" aria-hidden="true">03</span>
+  <div>
+    <div class="note-meta"><span class="tag">竖屏叙事</span><span>2026-11-09</span><span>约 7 分钟</span></div>
+    <h3>9:16 竖屏 180 秒：每一集都要有三次「留人点」</h3>
+    <p>竖屏短剧的节奏不是把横屏压窄，而是换一套注意力设计：前 5 秒、第 60 秒、第 150 秒各有任务。</p>
+    <span class="note-more">阅读全文</span>
+  </div>
+</a>
+      </div>
+
+      <p class="grid-note">以上三篇笔记为示例占位文章，可在源文件中替换为你的真实内容。</p>
+    </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="../index.html" aria-label="JasperFanAI 首页">
+          <span class="brand-mark" aria-hidden="true">JF</span>
+          <span class="brand-name">JasperFan<em>AI</em></span>
+        </a>
+        <p>贾府剧场主理人 · AIGC 短剧导演。把提示词，拍成一部剧。</p>
+      </div>
+      <div class="footer-col">
+        <h4>页面</h4>
+        <ul>
+          <li><a href="../index.html">首页</a></li>
+          <li><a href="../works/index.html">作品集</a></li>
+          <li><a href="../studio/index.html">贾府剧场</a></li>
+          <li><a href="../about/index.html">关于我</a></li>
+          <li><a href="../notes/index.html">创作笔记</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>联系</h4>
+        <div class="footer-mail">
+          <a data-site="mailto" href="mailto:hello@jasperfanai.com"><span data-site="email">hello@jasperfanai.com</span></a>
+          <button class="copy-inline js-copy-email" type="button" aria-label="复制邮箱地址">复制</button>
+        </div>
+        <p class="footer-domain">官网：<span class="mono" data-site="domain">jasperfanai.com</span></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> JasperFanAI · 贾府剧场</span>
+      <span>本站为示例内容版本：作品、经历与文章均为占位数据，可在文件内统一替换。</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="to-top" type="button" aria-label="回到顶部">
+  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="../assets/js/site.js"></script>
+</body>
+</html>
