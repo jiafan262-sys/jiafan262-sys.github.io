@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://jasperfanai.com/sitemap.xml
+Sitemap: https://jasperfanai.cn/sitemap.xml

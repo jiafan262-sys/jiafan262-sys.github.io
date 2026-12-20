@@ -7,8 +7,8 @@
   var SITE_DATA = {
     brand: 'JasperFanAI',
     studio: '贾府剧场',
-    domain: 'jasperfanai.com',
-    email: 'hello@jasperfanai.com',
+    domain: 'jasperfanai.cn',
+    email: 'hello@jasperfanai.cn',
     counts: { works: '08', genres: '04', formats: '02', steps: '05' }
   };
 
